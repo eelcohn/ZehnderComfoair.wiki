@@ -1,5 +1,5 @@
 1. Install [Universal Radio Hacker](https://github.com/jopohl/urh) (URH)
-2. Plug your [RTL-SDR](https://www.rtl-sdr.com/) into an USB port
+2. Plug your [RTL-SDR](https://www.rtl-sdr.com/) into an USB port (I've used a [Nooelec nesdr Smart RTL-SDR](https://www.amazon.de/dp/B01HA642SW/), but any type of RTL-SDR should work).
 3. Start URH
 4. Go to *File* -> *New Project* and create a new project. And adjust the settings as shown below.
 ![Universal Radio Hacker - New Project](https://github.com/eelcohn/ZehnderComfoair/blob/master/images/URH-NewProject.png)
